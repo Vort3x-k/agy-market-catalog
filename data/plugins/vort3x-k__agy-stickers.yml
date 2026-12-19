@@ -1,0 +1,9 @@
+url: https://github.com/Vort3x-k/agy-stickers
+pluginRoot: .
+category: creative-media
+releaseAsset: agy-stickers.tar.gz
+preservePaths:
+  - sidecars
+description:
+  zh: 本地个人表情包/梗图 MCP App：支持整文件夹拖入、四级像素去重、16合1免Key胶片视觉打标、零图片Token静默瞬发，可选桌面UI解锁微信风打字语义联想、Alt+E弹窗选图与原速GIF气泡。
+  en: Local-first bilingual personal meme & sticker MCP App with folder drag-and-drop, 4-stage pixel dedup, 16-in-1 filmstrip vision tagging, 0-image-token instant replies, plus optional Alt+E picker, type-to-suggest, and animated GIF bubbles.
